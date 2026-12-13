@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>福建省特检院叉车安全监管平台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar"></header>
+    <nav class="sidebar" aria-label="监管业务模块"></nav>
+    <main class="workspace">
+      <div role="navigation" aria-label="辖区路径" id="crumb" class="crumb-bar"></div>
+      <article class="page"></article>
+      <footer class="page-footer">
+        本页面为福建省特种设备安全监管平台V2
+        预览（2026-12-13），所有企业名称、号牌、人员及统计指标均为脱敏示例数据，不作为正式执法依据。
+      </footer>
+    </main>
+    <dialog aria-labelledby="detail-title"></dialog>
+    <dialog aria-labelledby="export-title" id="export"></dialog>
+    <div id="pop" tabindex="-1" popover></div>
+    <output aria-live="polite" hidden></output>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
